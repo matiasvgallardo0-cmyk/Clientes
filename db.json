@@ -1,0 +1,22 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Ana Torres",
+      "telefono": "+56912345678",
+      "pais": "Chile"
+    },
+    {
+      "id": 2,
+      "nombre": "Luis Garc\u00eda",
+      "telefono": "+54911223344",
+      "pais": "Argentina"
+    },
+    {
+      "id": 3,
+      "nombre": "Carla P\u00e9rez",
+      "telefono": "+51999888777",
+      "pais": "Per\u00fa"
+    }
+  ]
+}
